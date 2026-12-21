@@ -1,13 +1,8 @@
 # Opracowania matematyczne z 2024 roku
 
-Zbiór 11 opracowań edukacyjnych (76 stron), przygotowanych w wakacje 2024 roku, po maturze i przed rozpoczęciem studiów inżynierskich. Materiały powstały w związku z prowadzonym od 2023 roku nauczaniem matematyki oraz porządkowaniem wiedzy potrzebnej uczniom. Dokumenty opracowano w LaTeX; zawierają przykłady, schematy rozwiązań, rysunki i objaśnienia.
+W wakacje 2024 roku, po maturze i przed rozpoczęciem studiów inżynierskich, przygotowałem zbiór 11 opracowań matematycznych obejmujących łącznie 76 stron. Projekt powstał w związku z prowadzonymi przeze mnie od 2023 roku zajęciami z matematyki.
 
-## Co pokazują materiały?
-
-- systematyzację i klasyfikację informacji;
-- formułowanie logicznych argumentów, rozpatrywanie przypadków i rozwiązywanie problemów wieloetapowych;
-- przekład specjalistycznego zapisu na przystępne wyjaśnienia;
-- przygotowanie spójnej dokumentacji edukacyjnej z własnej inicjatywy.
+Moim celem było uporządkowanie wiedzy, przedstawienie metod rozwiązywania zadań oraz wyjaśnienie kolejnych etapów rozumowania. Materiały przygotowałem w LaTeX. Zawierają przykłady, dowody, schematy rozwiązań i rysunki.
 
 ## Spis materiałów
 
@@ -23,8 +18,4 @@ Zbiór 11 opracowań edukacyjnych (76 stron), przygotowanych w wakacje 2024 roku
 | Granice | 7 | Granice ciągów i funkcji, granice jednostronne, twierdzenie o trzech ciągach. | [PDF](materialy/08-granice.pdf) |
 | Szereg geometryczny | 4 | Suma szeregu, zbieżność i podciągi geometryczne. | [PDF](materialy/09-szereg-geometryczny.pdf) |
 | Styczna | 6 | Pochodne, równania stycznych i zadania praktyczne. | [PDF](materialy/10-styczna.pdf) |
-| Równania trygonometryczne | 10 | Tożsamości, podstawienia, kąt pomocniczy i równania okresowe. | [PDF](materialy/11-rownania-trygonometryczne.pdf) |
-
-## Autorstwo
-
-Materiały podpisane nazwiskiem Szymona Wojtasika. Opracowanie równań trygonometrycznych zawiera również podpisy M.K. i M.S. Karta rachunku prawdopodobieństwa nie zawiera podpisu w treści głównej.
+| Równania trygonometryczne (opracowanie współautorskie) | 10 | Tożsamości, podstawienia, kąt pomocniczy i równania okresowe. | [PDF](materialy/11-rownania-trygonometryczne.pdf) |
